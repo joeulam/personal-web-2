@@ -6,7 +6,7 @@ export const data = [
       "AI-powered web agent integrating RAG, LLMs, and MCP for contextual knowledge retrieval and tool execution.",
     techStack:
       "Next.js, TypeScript, SCSS, Framer Motion",
-    websiteURL: "https://mocha-assistant.vercel.app/",
+    websiteURL: "https://mocha.works/",
     gitURL: "https://github.com/joeulam/mocha",
     image: "/mocha.png",
   },
