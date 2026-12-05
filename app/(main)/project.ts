@@ -3,9 +3,8 @@ export const data = [
     key: "",
     title: "Mocha",
     description:
-      "AI-powered web agent integrating RAG, LLMs, and MCP for contextual knowledge retrieval and tool execution.",
-    techStack:
-      "Next.js, TypeScript, SCSS, Framer Motion",
+      "A private AI chat app that helps you plan, remember things, and search your notes.",
+    techStack: "Next.js, TypeScript, Tailwind CSS",
     websiteURL: "https://mocha.works/",
     gitURL: "https://github.com/joeulam/mocha",
     image: "/mocha.png",
